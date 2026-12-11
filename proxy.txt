@@ -9,8 +9,8 @@
 45.77.236.204,443,AU,Vultr Holdings, LLC
 79.124.7.236,444,BG,DA International Group Ltd. - AlphaVPS
 185.82.218.224,9443,BG,ITLDC EU2.SOF Datacenter Network
-146.235.59.153,2053,BR,Oracle Corporation
 144.22.204.102,50317,BR,Oracle Corporation
+146.235.59.153,2053,BR,Oracle Corporation
 150.230.27.23,16504,CA,Oracle Corporation
 172.98.207.58,443,CA,CENTRILOGICCANADA
 91.245.225.69,443,CH,GLB Bulut Teknolojisi Limited Sirketi
@@ -28,6 +28,7 @@
 194.39.204.118,65535,DE,Webhosting24 GmbH
 185.66.165.51,443,DE,Perfecto Mobile UK Ltd (/24 used in Germany)
 116.203.62.23,2053,DE,Hetzner Online GmbH
+139.162.133.162,58148,DE,139.162.0.0/16
 147.45.196.240,8443,DE,nuxtcloud
 158.180.49.11,8443,DE,oracle
 162.19.247.245,443,DE,OVH GmbH
@@ -42,6 +43,7 @@
 85.192.60.129,443,DE,AEZA GROUP LLC
 87.251.87.111,443,DE,nuxtcloud
 89.168.68.57,8443,DE,Oracle Svenska AB
+109.120.185.29,443,DE,AEZA GROUP LLC
 77.221.136.148,443,DE,AEZA GROUP LLC
 92.51.36.219,8443,DE,Timeweb, LLP
 89.19.211.109,8443,DE,Timeweb, LLP
@@ -55,10 +57,9 @@
 135.181.250.100,8443,FI,Hetzner Online GmbH
 139.28.221.213,48004,FI,PSERVERS Enterprise Network
 185.112.82.28,443,FI,Creanova
-193.124.190.40,2053,FI,FIRST SERVER, SOCIEDAD LIMITADA
 194.53.54.84,8443,FI,PSERVERS Enterprise Network
+193.124.190.40,2053,FI,FIRST SERVER, SOCIEDAD LIMITADA
 95.216.140.177,443,FI,Hetzner Online GmbH
-109.120.185.29,443,FI,AEZA GROUP LLC
 176.124.205.119,2053,FI,AEZA GROUP LLC
 147.45.72.32,8443,FI,AEZA GROUP LLC
 147.45.76.69,443,FI,AEZA GROUP LLC
@@ -72,10 +73,10 @@
 51.38.44.17,443,FR,OVH SAS
 82.64.152.55,20304,FR,Free SAS
 185.66.164.51,443,GB,Perfecto Mobile UK LTD
-159.65.94.176,8080,GB,DigitalOcean, LLC
 103.13.208.242,443,GB,O.M.C. COMPUTERS & COMMUNICATIONS LTD
-104.128.190.209,443,GB,365 Group LLC
+159.65.94.176,8080,GB,DigitalOcean, LLC
 109.169.76.23,443,GB,Iomart Managed Services Limited
+104.128.190.209,443,GB,365 Group LLC
 198.244.235.173,179,GB,OVH Ltd
 221.125.10.8,57537,HK,HGC Global Communications Limited
 36.95.152.58,12137,ID,PT Telekomunikasi Indonesia
@@ -91,8 +92,8 @@
 45.76.198.248,443,JP,Vultr Holdings, LLC
 150.230.5.34,45681,JP,Oracle Corporation
 139.162.102.152,7002,JP,Akamai Connected Cloud / Linode
-150.230.214.172,16957,JP,Oracle Corporation
 149.28.21.106,443,JP,Vultr Holdings, LLC
+150.230.214.172,16957,JP,Oracle Corporation
 140.83.57.20,13118,JP,imported inetnum object for OCPL-1
 138.2.59.96,10129,JP,Oracle Corporation
 138.2.49.197,587,JP,Oracle Corporation
@@ -109,11 +110,9 @@
 152.69.229.175,22558,KR,Oracle Corporation
 131.186.24.124,587,KR,Oracle Public Cloud
 132.226.21.116,6056,KR,Oracle Public Cloud
-132.145.84.148,39567,KR,Oracle Public Cloud
-140.238.5.75,13644,KR,Oracle Public Cloud
 152.67.211.114,58337,KR,Oracle Public Cloud
+132.145.84.148,39567,KR,Oracle Public Cloud
 152.70.89.135,587,KR,Oracle Corporation
-79.142.51.162,65000,KZ,SMARTNET TOO
 46.8.237.3,443,LV,CGI GLOBAL LIMITED
 31.58.137.94,443,LV,Private Customer
 195.123.212.222,8443,LV,Green Floid LLC
@@ -124,8 +123,8 @@
 194.58.39.80,443,NL,Baxet Group Inc.
 45.155.249.66,443,NL,servinga GmbH
 94.241.174.229,443,NL,Timeweb, LLP
-45.154.35.160,443,NL,SkyCore Technologies L.L.C-FZ
 88.218.248.195,443,NL,GLB Bulut Teknolojisi Limited Sirketi
+45.154.35.160,443,NL,SkyCore Technologies L.L.C-FZ
 93.113.171.31,443,NL,Baxet Group Inc.
 212.34.153.65,443,NL,Amsterdam, Netherlands
 81.22.132.183,443,NL,Internet Utilities Europe and Asia Limited
@@ -143,8 +142,8 @@
 23.108.217.103,443,NL,Servers.com B.V.
 89.110.68.158,443,NL,Amsterdam, Netherlands
 66.151.33.252,443,NL,HOSTKEY B.V.
-93.113.171.95,443,NL,Baxet Group Inc.
 185.94.164.160,443,NL,FIRST SERVER LIMITED
+93.113.171.95,443,NL,Baxet Group Inc.
 2.59.183.140,443,NL,SERVA ONE LTD
 193.160.96.232,443,NL,FiberXpress BV
 213.183.51.71,443,NL,Melbicom infrastructure
@@ -156,11 +155,12 @@
 103.102.228.113,443,NL,Individual Entrepreneur Anton Levin
 95.179.140.212,443,NL,JW Lucasweg 35
 146.190.236.144,443,NL,DigitalOcean, LLC
-193.109.69.78,8443,NL,HOSTKEY B.V.
 193.178.172.225,2053,NL,SERVERS TECH FZCO
+193.109.69.78,8443,NL,HOSTKEY B.V.
 212.34.146.6,8443,NL,Amsterdam, Netherlands
 45.133.118.153,443,NL,Hizakura B.V.
 80.85.246.195,2053,NL,Amsterdam, Netherlands
+89.110.120.140,2053,NL,Amsterdam, Netherlands
 146.59.19.208,2053,PL,OVH Sp. z o. o.
 70.34.244.250,53062,PL,The Constant Company, LLC
 91.149.253.249,443,PL,BG-NETWORK
@@ -171,7 +171,7 @@
 185.39.30.67,2053,RO,Friendhosting LTD
 38.180.100.80,443,RS,3NT SOLUTIONS LLP
 147.45.245.15,443,RU,JSC TIMEWEB
-185.105.117.222,443,RU,PSERVERS Enterprise Network
+188.225.34.155,443,RU,TimeWeb Ltd.
 45.95.203.214,2053,RU,FIRST SERVER, SOCIEDAD LIMITADA
 45.82.80.96,443,SE,Internetport Sweden AB
 129.151.198.3,2053,SE,Oracle Corporation
@@ -182,27 +182,28 @@
 129.150.36.188,53435,SG,Oracle Corporation
 143.42.66.91,443,SG,Viewqwest Pte Ltd
 164.52.2.100,443,SG,UCUL-SG
-164.52.2.99,443,SG,UCUL-SG
 164.52.2.98,443,SG,UCUL-SG
+164.52.2.99,443,SG,UCUL-SG
 168.138.165.174,443,SG,Oracle Public Cloud
 43.156.116.194,443,SG,6 COLLYER QUAY
 43.156.181.203,443,SG,16 COLLYER QUAY
 185.219.134.25,31564,TR,hostigger_datacenter_TR
 129.153.127.204,20756,US,Oracle Corporation
 107.173.250.62,444,US,RackNerd LLC
-23.94.43.51,443,US,RackNerd LLC
 23.95.113.61,443,US,RackNerd LLC
+23.94.43.51,443,US,RackNerd LLC
 107.173.87.103,443,US,RackNerd LLC
 162.219.120.218,443,US,Cluster Logic Inc
-159.65.162.90,4431,US,DigitalOcean, LLC
 107.175.245.68,50242,US,RackNerd LLC
 195.123.241.122,50008,US,Total server solutions LLC
 167.234.216.84,65501,US,Oracle Corporation
 150.230.168.70,50479,US,Oracle Corporation
 47.253.87.21,52315,US,Alibaba Cloud - US
 158.101.39.0,42979,US,Oracle Public Cloud
+91.149.239.206,443,US,BG-NETWORK
 192.9.228.70,14123,US,Oracle Corporation
 104.168.167.197,27213,US,HostPapa
+104.234.50.53,443,US,Private Customer
 107.173.30.154,27149,US,ColoCrossing
 129.146.46.164,443,US,Oracle Corporation
 129.159.37.19,30488,US,Oracle Corporation
@@ -218,136 +219,5 @@
 34.168.95.100,12388,US,Google LLC
 43.130.105.166,65002,US,6 COLLYER QUAY
 45.151.132.228,19034,US,Spartan Host Ltd
-64.181.240.173,443,US,Oracle Corporation
 72.13.122.137,443,US,Total Uptime Technologies LLC
 74.121.150.129,8443,US,IT7 Networks Inc
-162.159.250.121,443,US,Microsoft Corporation
-104.16.131.239,443,US,Microsoft Corporation
-104.17.152.170,443,US,Microsoft Corporation
-141.101.114.213,443,US,Microsoft Corporation
-104.18.170.118,443,US,Microsoft Corporation
-104.17.56.126,443,US,Microsoft Corporation
-104.18.208.219,443,US,Microsoft Corporation
-104.21.229.15,443,US,Microsoft Corporation
-104.17.92.173,443,US,Microsoft Corporation
-104.19.149.151,443,US,Microsoft Corporation
-104.18.79.20,443,US,Microsoft Corporation
-104.17.177.130,443,US,Microsoft Corporation
-104.18.96.247,443,US,Microsoft Corporation
-172.67.107.103,443,US,Microsoft Corporation
-172.67.96.151,443,US,Microsoft Corporation
-104.18.196.14,443,US,Microsoft Corporation
-104.16.184.58,443,US,Microsoft Corporation
-104.19.102.108,443,US,Microsoft Corporation
-104.19.237.245,443,US,Microsoft Corporation
-162.159.138.248,443,US,Microsoft Corporation
-162.159.135.34,443,US,Microsoft Corporation
-104.17.176.69,443,US,Microsoft Corporation
-162.159.137.182,443,US,Microsoft Corporation
-104.16.78.140,443,US,Microsoft Corporation
-104.16.161.182,443,US,Microsoft Corporation
-104.16.10.10,443,US,Microsoft Corporation
-104.18.253.24,443,US,Microsoft Corporation
-104.16.111.90,443,US,Microsoft Corporation
-104.16.111.220,443,US,Microsoft Corporation
-104.16.100.139,443,US,Microsoft Corporation
-104.16.120.53,443,US,Microsoft Corporation
-104.19.192.155,443,US,Microsoft Corporation
-104.18.152.253,443,US,Microsoft Corporation
-162.159.160.215,443,US,Microsoft Corporation
-104.18.145.135,443,US,Microsoft Corporation
-104.18.152.104,443,US,Microsoft Corporation
-104.16.216.157,443,US,Microsoft Corporation
-162.159.160.60,443,US,Microsoft Corporation
-104.19.190.151,443,US,Microsoft Corporation
-104.16.254.39,443,US,Microsoft Corporation
-104.17.6.73,443,US,Microsoft Corporation
-104.17.145.145,443,US,Microsoft Corporation
-104.16.21.46,443,US,Microsoft Corporation
-104.17.84.53,443,US,Microsoft Corporation
-104.16.31.195,443,US,Microsoft Corporation
-104.17.193.89,443,US,Microsoft Corporation
-104.16.112.143,443,US,Microsoft Corporation
-104.19.101.225,443,US,Microsoft Corporation
-104.20.14.247,443,US,Microsoft Corporation
-104.19.52.21,443,US,Microsoft Corporation
-104.19.135.72,443,US,Microsoft Corporation
-104.19.30.138,443,US,Microsoft Corporation
-162.159.152.46,443,US,Microsoft Corporation
-172.64.86.70,443,US,Microsoft Corporation
-104.17.85.193,443,US,Microsoft Corporation
-104.21.116.6,443,US,Microsoft Corporation
-172.67.204.250,443,US,Microsoft Corporation
-172.67.175.69,443,US,Microsoft Corporation
-172.67.78.38,443,US,Microsoft Corporation
-172.67.73.108,443,US,Microsoft Corporation
-104.21.37.104,443,US,Microsoft Corporation
-104.18.74.187,443,US,Microsoft Corporation
-104.19.106.103,443,US,Microsoft Corporation
-104.16.128.143,443,US,Microsoft Corporation
-172.64.67.117,443,US,Microsoft Corporation
-104.16.190.112,443,US,Microsoft Corporation
-162.159.236.194,443,US,Microsoft Corporation
-141.101.113.10,443,US,Microsoft Corporation
-172.67.251.117,443,US,Microsoft Corporation
-172.64.83.52,443,US,Microsoft Corporation
-172.67.170.111,443,US,Microsoft Corporation
-172.67.157.233,443,US,Microsoft Corporation
-172.67.156.144,443,US,Microsoft Corporation
-104.17.25.74,443,US,Microsoft Corporation
-104.17.175.177,443,US,Microsoft Corporation
-104.16.72.75,443,US,Microsoft Corporation
-104.17.34.6,443,US,Microsoft Corporation
-104.21.233.242,443,US,Microsoft Corporation
-172.67.156.230,443,US,Microsoft Corporation
-104.19.206.43,443,US,Microsoft Corporation
-104.18.240.81,443,US,Microsoft Corporation
-172.67.150.64,443,US,Microsoft Corporation
-104.16.241.150,443,US,Microsoft Corporation
-104.19.130.231,443,US,Microsoft Corporation
-162.159.255.151,443,US,Microsoft Corporation
-104.17.115.36,443,US,Microsoft Corporation
-172.67.162.213,443,US,Microsoft Corporation
-104.19.163.55,443,US,Microsoft Corporation
-104.19.89.243,443,US,Microsoft Corporation
-104.18.194.110,443,US,Microsoft Corporation
-104.17.76.45,443,US,Microsoft Corporation
-104.18.216.53,443,US,Microsoft Corporation
-104.19.142.186,443,US,Microsoft Corporation
-162.159.135.233,443,US,Microsoft Corporation
-104.19.41.40,443,US,Microsoft Corporation
-104.17.49.229,443,US,Microsoft Corporation
-104.16.10.225,443,US,Microsoft Corporation
-104.17.182.138,443,US,Microsoft Corporation
-104.16.10.185,443,US,Microsoft Corporation
-172.67.168.213,443,US,Microsoft Corporation
-104.19.245.159,443,US,Microsoft Corporation
-104.19.110.107,443,US,Microsoft Corporation
-172.67.73.180,443,US,Microsoft Corporation
-104.19.113.200,443,US,Microsoft Corporation
-104.19.24.224,443,US,Microsoft Corporation
-162.159.133.88,443,US,Microsoft Corporation
-104.19.162.252,443,US,Microsoft Corporation
-162.159.160.16,443,US,Microsoft Corporation
-162.159.137.164,443,US,Microsoft Corporation
-172.67.166.204,443,US,Microsoft Corporation
-104.16.135.128,443,US,Microsoft Corporation
-104.18.226.190,443,US,Microsoft Corporation
-104.19.62.227,443,US,Microsoft Corporation
-104.17.227.221,443,US,Microsoft Corporation
-104.18.185.251,443,US,Microsoft Corporation
-162.159.136.212,443,US,Microsoft Corporation
-162.159.135.248,443,US,Microsoft Corporation
-104.21.107.156,443,US,Microsoft Corporation
-104.19.253.64,443,US,Microsoft Corporation
-162.159.160.88,443,US,Microsoft Corporation
-104.18.19.75,443,US,Microsoft Corporation
-104.19.121.142,443,US,Microsoft Corporation
-104.24.175.124,443,US,Microsoft Corporation
-162.159.160.195,443,US,Microsoft Corporation
-162.159.160.0,443,US,Microsoft Corporation
-162.159.160.45,443,US,Microsoft Corporation
-162.159.160.41,443,US,Microsoft Corporation
-162.159.160.18,443,US,Microsoft Corporation
-162.159.160.36,443,US,Microsoft Corporation
-162.159.160.247,443,US,Microsoft Corporation
